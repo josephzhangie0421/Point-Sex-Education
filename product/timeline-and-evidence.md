@@ -9,8 +9,7 @@
 | **2023** | The original portfolio explicitly locates the team's business-plan origin at the National Youth Entrepreneur Camp in 2023 | Team venture concept originated in 2023 |
 | **Early venture planning; exact dates unconfirmed** | Fund-use plan, cost notes, user-group research summary, and static demo | Child/parent proposition, an early 7–14 audience, research summary, and planning work; budget plans are not funds received or spending evidence |
 | **August 2024 artifacts** | Date-bearing research screenshot filenames | Research collection artifacts exist for this period; filenames are not a complete activity log |
-| **October–November 2024 artifacts** | Date-bearing logo files, architecture screenshot, and design materials | Evidence of visual-identity and interaction-design work in this period |
-| **Later portfolio presentation; exact completion date unconfirmed** | Seven-page Point portfolio | Later 6–12 audience and a coherent set of high-fidelity screens |
+| **October–November 2024 artifacts** | Date-bearing logo files, architecture screenshot, and design materials | Evidence of visual-identity and interaction-design work in this period | Seven-page Point portfolio | Later 6–12 audience and a coherent set of high-fidelity screens |
 | **December 2026** | This portfolio preparation | English synthesis, public-asset selection, and clearly labeled retrospective proposals |
 
 Do not read these rows as a verified uninterrupted employment period or as a launch timeline. The archive does not establish an exact end date.
