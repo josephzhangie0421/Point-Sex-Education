@@ -7,7 +7,7 @@ Point is a mobile learning concept for children in China that combines illustrat
 | At a glance | |
 |---|---|
 | **My scope** | Problem framing, research synthesis, competitive analysis, product direction, curriculum structure, and UX/UI design |
-| **Audience** | Children ages **6–12** in the later design, with parents as supporting stakeholders; the early venture concept targeted ages 7–14 |
+| **Audience** | Children ages **6–12** 
 | **Project period** | Concept originated at a youth entrepreneurship camp in **2023**; research and design artifacts are dated **2024** |
 | **Research** | 150+ online survey responses, complemented by qualitative discovery and secondary research |
 | **Key decision** | Combine structured learning with scenario practice instead of relying on an information library alone |
