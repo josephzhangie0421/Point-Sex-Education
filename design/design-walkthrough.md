@@ -16,6 +16,8 @@ I organized the architecture around loading, main content, search, and age setti
 |---|---|---|---|
 | Welcome | Recognize the product | Compact Point mark and pastel treatment | Establish an approachable visual identity |
 | Learning home | Find a chapter | Chapter cards, age control, and search entry | Bring content discovery into one place |
+| Article | Explore a topic | Text-and-image content layout | Support focused reading and browsing |
+| Chapter video | Watch an explanation | Topic-focused video presentation | Offer a visual route into the concept |
 | Scenario selection | Choose a situation | Numbered grid and navigation controls | Present practice as a set of approachable steps |
 | Scenario question | Consider a response | Contextual prompt and distinct answer choices | Invite the learner to apply a concept |
 
@@ -39,15 +41,3 @@ The feedback paths are particularly important: a response leads to an explanatio
 <img src="../assets/brand/point-logo.png" width="540" alt="Original Point logo exploration in pink and navy">
 
 I explored a compact P mark and a warm palette to give Point an approachable identity. The design process moved from game-inspired references toward a flatter interface treatment, combining illustrated content with clear chapter and scenario layouts.
-
-## Next design refinements
-
-My next iteration would focus on:
-
-- Testing the distinction between articles, chapters, and scenarios through navigation tasks.
-- Aligning the age selector with the 6–12 audience and refining reading complexity by age band.
-- Making answer feedback explain the concept and support reflection.
-- Reviewing text contrast, target sizes, and audio/video alternatives.
-- Refining sample wording with education-specialist input.
-
-[Original asset attribution →](../assets/README.md)

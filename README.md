@@ -22,13 +22,11 @@ I led product discovery and design for Point, a children's sexuality-education a
 
 *Welcome → learning home → scenario selection: a visual walkthrough of the learning journey.*
 
-**Explore:** [Research](research/research-synthesis.md) · [Competitors](research/competitive-analysis.md) · [Product decisions](product/strategy-and-decisions.md) · [Curriculum](product/curriculum.md) · [Design walkthrough](design/design-walkthrough.md) · [Deliverables & scope](product/feature-status.md)
+**Explore:** [Research](research/research-synthesis.md) · [Competitors](research/competitive-analysis.md) · [Product decisions](product/strategy-and-decisions.md) · [Curriculum](product/curriculum.md) · [Design walkthrough](design/design-walkthrough.md)
 
 ## Project Overview
 
 Point began as a team venture at the National Youth Entrepreneur Camp. I developed its educational proposition into a mobile experience that connects articles, chapter-based lessons, videos, and scenario questions. The product challenge was to make sensitive subjects approachable while giving children a coherent path through the material.
-
-[Project development and contributions →](product/timeline-and-evidence.md)
 
 ## My Role & Responsibilities
 
@@ -56,7 +54,7 @@ I turned research from **150+ online survey responses**, qualitative discovery, 
 | Age and reading ability shape learning needs | Explore multiple ways to engage with a topic | Age selection, articles, and video layouts |
 | Learners need opportunities to apply information | Connect explanations with contextual practice | Scenario questions, explanations, and retry paths |
 
-[Research approach and insight-to-decision map →](research/research-synthesis.md)
+[Research approach and learning needs →](research/research-synthesis.md)
 
 ## Competitive Analysis
 
@@ -78,7 +76,7 @@ My central hypothesis was that **a structured lesson followed by a contextual ch
 
 The design balanced curriculum breadth with age relevance, playful presentation with topic sensitivity, and parental involvement with child privacy. These tradeoffs guided the information structure and interaction model.
 
-[Product decisions and next-step validation plan →](product/strategy-and-decisions.md)
+[Product decisions and tradeoffs →](product/strategy-and-decisions.md)
 
 ## Curriculum & Product Design
 
@@ -104,8 +102,6 @@ I turned a broad venture idea into a defined product experience, delivering rese
 
 The work strengthened my ability to translate research into product choices and connect content strategy with interaction design. My key takeaway is to evaluate **comprehension alongside engagement**: an appealing learning experience should also help users explain and apply a concept.
 
-A [retrospective AI opportunity assessment](product/ai-opportunity-assessment.md) extends the case study with a proposal for adult-facing content assistance and a quality-focused evaluation plan.
-
 ---
 
-[Source notes](research/source-notes.md) · [Asset attribution](assets/README.md) · [Privacy and rights](NOTICE.md)
+[Privacy and rights](NOTICE.md)

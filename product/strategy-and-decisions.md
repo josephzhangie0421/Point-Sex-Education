@@ -21,20 +21,8 @@ A structured lesson followed by a contextual choice could help children connect 
 
 The core design spans six screens: welcome, learning home, article, chapter video, scenario selection, and scenario question. The interaction flow connects these with search, age settings, explanations, and retry paths.
 
-Exploratory ideas included parent dashboards, growth avatars, community features, recommendations, and AR/VR. The [scope overview](feature-status.md) distinguishes the screen designs, interaction specifications, and exploratory concepts.
+The [design walkthrough](../design/design-walkthrough.md) details the six screen designs and the interaction model. Parent dashboards, avatars, community features, and recommendations were broader concept explorations.
 
-## Proposed next-step validation
+## Next validation focus
 
-I would begin with one topic and a complete learn–practice–feedback loop to evaluate the core experience before expanding the content.
-
-| Test | Question | Measure | Product decision |
-|---|---|---|---|
-| Navigation task | Can the learner find the relevant topic? | Unassisted task completion and observed navigation errors | Refine hierarchy and labeling |
-| Comprehension task | Is the explanation understood? | Learner explanations assessed against a defined rubric | Revise confusing material |
-| Transfer scenario | Can the learner apply the concept in a different situation? | Reasoning and responses to a new scenario | Refine the connection between explanation and practice |
-| Feedback review | Does the response help the learner understand the choice? | Misunderstandings and subsequent reasoning | Improve explanations and retry behavior |
-| Parent-support discussion | Which support is useful and acceptable? | Recurring needs and privacy expectations | Shape parent-facing requirements |
-
-I would define success criteria before testing and assess comprehension alongside engagement.
-
-**Further reading:** [project development](timeline-and-evidence.md) · [research synthesis](../research/research-synthesis.md) · [deliverables and scope](feature-status.md).
+I would start with a single topic and evaluate whether a learner can find the content, explain the concept, and apply it in a new scenario. Task completion, misunderstandings, and the learner's reasoning would guide refinements to navigation, content, and feedback.

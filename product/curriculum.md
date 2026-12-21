@@ -20,20 +20,10 @@ I used this taxonomy as a basis for organizing topics, then explored how a learn
 | Practice | Scenario selection and a sample multiple-choice question | Place the concept in a recognizable context |
 | Feedback | Explanation paths and retry in the interaction sketch | Help the learner reflect on a response |
 
-## Learning loop
+## Feedback design
 
-1. Select an age setting or topic.
-2. Open a chapter and explore its concept explanation.
-3. Choose a scenario and consider the response options.
-4. Read the explanation associated with the choice.
-5. Retry or continue to another scenario.
+The learning flow connects a scenario response to an explanation, followed by a retry or continuation. I designed this sequence to encourage reflection on the underlying concept. Clear, non-blaming language and reading complexity appropriate to the age group are priorities for the next content iteration.
 
-The interaction sketch connects these steps into one journey, while the screen designs show the learning home, content presentation, and scenario experience.
+## Educational reference
 
-## Design rationale and next refinements
-
-The curriculum and interaction model share one goal: help children connect information with context. Scenario questions give the learner a decision to consider, and feedback provides a place to explain the underlying concept.
-
-For the next iteration, I would refine the sample answer labels, align reading complexity with age bands, and make feedback clear and non-blaming. I would pair education-specialist content review with accessibility and comprehension testing before expanding the topic library.
-
-**References:** software-framework and product-planning notes; original portfolio pp. 4–7; UNESCO guidance. [Source notes →](../research/source-notes.md)
+UNESCO et al. (2018). *International technical guidance on sexuality education: an evidence-informed approach*. Revised edition. [Publisher's overview](https://www.unesco.org/en/articles/international-technical-guidance-sexuality-education-evidence-informed-approach).
