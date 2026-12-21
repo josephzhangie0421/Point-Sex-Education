@@ -1,0 +1,13 @@
+# Keep private sources and working material outside this repository.
+.DS_Store
+Thumbs.db
+work/
+private/
+raw/
+.env
+.env.*
+*.docx
+*.pptx
+*.pdf
+*.ai
+*.zip
