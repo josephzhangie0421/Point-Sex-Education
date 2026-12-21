@@ -4,39 +4,37 @@
 
 ## Product hypothesis
 
-For children who need an approachable way to learn about bodies, relationships, and personal safety, Point proposes a structured mobile learning experience that connects explanations with contextual practice. Parents are supporting stakeholders. The design work explores the hypothesis; it does not validate it.
+A structured lesson followed by a contextual choice could help children connect abstract knowledge with situations they recognize. I used this hypothesis to organize Point around a learn–practice–feedback journey, with parents as supporting stakeholders.
 
-## Decisions evidenced in the materials
+## Key product decisions
 
-| Decision | Source evidence | Product rationale | Tradeoff / limit |
+| Decision | Rationale | Design expression | Tradeoff |
 |---|---|---|---|
-| Frame a child-facing learning experience | Early concept and later portfolio | Make material accessible to the intended learner | Parents also influence adoption and suitability |
-| Use ages 6–12 in the later presentation | Portfolio p. 3 and PPT slide 3; early plan uses 7–14 | Give the design a more specific audience | Reason and timing of the age-range change are not fully documented |
-| Organize articles and chapters separately | Original information architecture | Support both browsing and structured learning | Two routes can create navigation ambiguity |
-| Combine concepts, videos, and scenarios | Framework documents and UI screens | Offer explanation and an opportunity to practice | Each format adds content and review effort |
-| Include feedback and retry after a choice | Framework document and interaction sketch | Make the response part of a learning loop | Repeated guessing may look like mastery |
-| Explore shared educational content | Research notes on gender separation | Avoid unnecessarily restricting access to knowledge | Needs inclusive, age-appropriate content review |
+| Center the child learner | Make the experience approachable to the person using the content | Child-facing learning home and chapter navigation | Account for parents' expectations without overwhelming the core journey |
+| Focus the design on ages 6–12 | Give content and interaction design a specific audience | Audience definition and age-setting exploration | Address variation in reading ability within the age range |
+| Separate articles and chapters | Support both browsing and structured learning | Two content branches in the information architecture | Make the distinction clear in navigation |
+| Combine concepts, videos, and scenarios | Connect explanation with application | Chapter content and scenario screens | Manage the content and review effort across formats |
+| Include feedback and retry | Make choices an opportunity to reflect | Annotated answer-explanation paths | Encourage understanding rather than repeated guessing |
+| Favor shared educational content | Support inclusive understanding | Curriculum research and perspective exploration | Review language and topics for age relevance |
 
-The rationales above synthesize the source material. They are not reconstructed meeting minutes or evidence of an experiment that selected a winner.
+## Product scope
 
-## Demonstrated scope versus broader vision
+The core design spans six screens: welcome, learning home, article, chapter video, scenario selection, and scenario question. The interaction flow connects these with search, age settings, explanations, and retry paths.
 
-The later screens show a welcome screen, learning home, article, chapter video, scenario picker, and scenario question. The interaction sketch additionally specifies search, age selection, and feedback navigation.
+Exploratory ideas included parent dashboards, growth avatars, community features, recommendations, and AR/VR. The [scope overview](feature-status.md) distinguishes the screen designs, interaction specifications, and exploratory concepts.
 
-Parent dashboards, growth avatars, community, recommendations, and AR/VR appear in earlier plans or brainstorming. They are **not established as implemented**, and the archive does not document a formal prioritization exercise that rejected them. This portfolio uses the later learning journey as its case-study focus because it has the strongest design evidence.
+## Proposed next-step validation
 
-## Retrospective MVP proposal — not an original delivery claim
+I would begin with one topic and a complete learn–practice–feedback loop to evaluate the core experience before expanding the content.
 
-I would start validation with one narrow topic and a complete learn–practice–feedback loop, instead of trying to validate the entire content library at once.
-
-| Proposed test | Question | Measure | Decision rule |
+| Test | Question | Measure | Product decision |
 |---|---|---|---|
-| Navigation task | Can the learner find the relevant topic? | Unassisted completions / attempted tasks, with observed errors | Resolve recurring navigation failures before adding topics |
-| Comprehension task | Is the explanation understood? | Correct explanations on a pre-defined rubric / evaluated responses | Revise confusing material before expanding the pilot |
-| Transfer scenario | Can learning be applied to a new situation? | Rubric-scored responses to a different scenario | Do not infer learning from repeated-question completion |
-| Feedback review | Does an incorrect choice lead to a useful explanation? | Misunderstandings and subsequent reasoning | Change feedback that encourages guessing or blame |
-| Parent-support discussion | What support is useful and acceptable? | Thematic findings; no fabricated percentage | Resolve privacy expectations before dashboard requirements |
+| Navigation task | Can the learner find the relevant topic? | Unassisted task completion and observed navigation errors | Refine hierarchy and labeling |
+| Comprehension task | Is the explanation understood? | Learner explanations assessed against a defined rubric | Revise confusing material |
+| Transfer scenario | Can the learner apply the concept in a different situation? | Reasoning and responses to a new scenario | Refine the connection between explanation and practice |
+| Feedback review | Does the response help the learner understand the choice? | Misunderstandings and subsequent reasoning | Improve explanations and retry behavior |
+| Parent-support discussion | Which support is useful and acceptable? | Recurring needs and privacy expectations | Shape parent-facing requirements |
 
-No baseline, target lift, sample size, or pass rate is claimed. Thresholds and study design would need to be defined before research begins.
+I would define success criteria before testing and assess comprehension alongside engagement.
 
-**Source basis:** [evidence map](timeline-and-evidence.md), [research synthesis](../research/research-synthesis.md), and [feature status](feature-status.md).
+**Further reading:** [project development](timeline-and-evidence.md) · [research synthesis](../research/research-synthesis.md) · [deliverables and scope](feature-status.md).

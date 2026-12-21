@@ -1,38 +1,33 @@
-# Timeline, contribution, and evidence
+# Project development and contributions
 
 [← Portfolio](../README.md)
 
 ## Timeline
 
-| Period | Evidence | Supported interpretation |
+| Phase | Period | Work and deliverables |
 |---|---|---|
-| **2023** | The original portfolio explicitly locates the team's business-plan origin at the National Youth Entrepreneur Camp in 2023 | Team venture concept originated in 2023 |
-| **Early venture planning; exact dates unconfirmed** | Fund-use plan, cost notes, user-group research summary, and static demo | Child/parent proposition, an early 7–14 audience, research summary, and planning work; budget plans are not funds received or spending evidence |
-| **August 2024 artifacts** | Date-bearing research screenshot filenames | Research collection artifacts exist for this period; filenames are not a complete activity log |
-| **October–November 2024 artifacts** | Date-bearing logo files, architecture screenshot, and design materials | Evidence of visual-identity and interaction-design work in this period | Seven-page Point portfolio | Later 6–12 audience and a coherent set of high-fidelity screens |
-| **December 2026** | This portfolio preparation | English synthesis, public-asset selection, and clearly labeled retrospective proposals |
-
-Do not read these rows as a verified uninterrupted employment period or as a launch timeline. The archive does not establish an exact end date.
+| Venture formation | **2023** | Developed the team business concept at the National Youth Entrepreneur Camp |
+| Discovery and planning | Early project development | Explored child and parent needs, collected survey input, and developed the initial proposition |
+| Research synthesis | **2024 research materials** | Connected audience research, educational references, and competitor analysis to product direction |
+| Interaction and visual design | **2024 design materials** | Developed information architecture, annotated flows, logo exploration, and high-fidelity screens |
+| Portfolio retrospective | **December 2026** | Organized the case study and added proposed validation priorities and an AI opportunity assessment |
 
 ## Role attribution
 
-The author confirms **Co-founder & Product Lead** as the role for the full project tenure and confirms ownership of the Point work presented here. This role and contribution scope were clarified by the author during portfolio preparation; they are not inferred from file metadata.
+As **Co-founder & Product Lead**, I led the product and design work presented here: research synthesis, competitive analysis, product direction, curriculum structure, information architecture, interaction flows, and UI design. The venture originated as a team project at the National Youth Entrepreneur Camp.
 
-The team's original venture context is retained. Third-party reference reports, another creator's portfolio, and teaching materials are not represented as the author's work.
+## Contribution-to-deliverable map
 
-## Claim-to-evidence map
-
-| Claim | Source locator | Evidence level |
+| Contribution | Deliverable | Supporting source |
 |---|---|---|
-| Team venture origin in 2023 | Original Point portfolio p. 2, “Inspiration” | Explicit source statement |
-| Later audience of 6–12 | Original portfolio p. 3; presentation slide 3 | Explicit source statement |
-| Early audience of 7–14 | Team venture plan and research summary | Explicit source statement |
-| Research and competitor work | Dedicated research documents; portfolio pp. 2–4 | Existing artifacts; study limitations apply |
-| Learning architecture | Architecture image and software-framework notes | Existing design artifact |
-| Interaction and feedback design | Annotated hand-drawn flow; portfolio pp. 4–5 | Existing design artifact |
-| Six distinct high-fidelity screen types | Original portfolio p. 6 | Count of displayed design types, not implemented features |
-| Curriculum framework | Framework notes and embedded reference headings; portfolio p. 7 | Planning evidence, not a complete validated syllabus |
-| Product-lead role and personal contribution | Author clarification during portfolio preparation | Author-confirmed |
-| AI opportunity and proposed validation plan | Newly written retrospective documents | Proposal, not historical execution |
+| Frame the product opportunity | Venture concept and problem statement | Original portfolio p. 2 and venture-planning notes |
+| Define the audience | Child-focused design for ages 6–12 | Original portfolio p. 3; presentation slide 3 |
+| Synthesize research | Insights connected to product decisions | User-group research summary and dedicated research documents |
+| Assess competitors | Format comparison and positioning direction | Domestic and international competitor notes; portfolio pp. 3–4 |
+| Organize the product | Information architecture | Architecture image and software-framework notes |
+| Design the learning journey | Annotated interaction and feedback flows | Hand-drawn flow; portfolio pp. 4–5 |
+| Develop the interface | Six high-fidelity screen designs | Original portfolio p. 6 |
+| Structure the curriculum | Topic framework and learning sequence | Product-planning notes, reference headings, and portfolio p. 7 |
+| Extend the product thinking | Proposed validation and AI opportunity assessment | Portfolio retrospective |
 
-**Evidence discipline:** no budget is treated as revenue; no screenshot is treated as proof of deployed software; no external institution is presented as a partner without evidence.
+[Research and reference details →](../research/source-notes.md)

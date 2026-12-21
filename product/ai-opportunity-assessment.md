@@ -1,36 +1,36 @@
-# AI opportunity assessment — unbuilt retrospective proposal
+# AI opportunity assessment
 
 [← Portfolio](../README.md)
 
-**Written for this case study in December 2026. This is not a feature Point built, shipped, or tested.** The original notes mention possible algorithms and AI-assisted image tools, and label part of a SWOT as AI-written. They do not evidence model integration, a recommendation system, retrieval, or a chatbot.
+*Retrospective proposal, December 2026.*
 
 ## Product question
 
-Could AI help an adult content editor prepare age-appropriate lesson drafts without compromising factual accuracy, source traceability, or the clarity of sensitive educational content?
+Could AI help an adult content editor prepare age-appropriate lesson drafts while preserving factual accuracy, source traceability, and clarity?
 
-This is a bounded opportunity to assess, not a reason to add AI to the child-facing prototype. The first comparison should be against a manual, template-based workflow.
+Building on the project's exploration of content tools, I would assess AI within a focused editorial workflow. The starting point is a comparison with manual templates and approved content.
 
 ## Proposed scope
 
-| Option | Potential value | Main constraint | Initial decision |
+| Option | Potential value | Key consideration | Proposed priority |
 |---|---|---|---|
-| Manual templates and approved content | Predictable structure and review | Editing effort | Baseline to measure |
-| AI draft assistance for adult editors | Faster first drafts and simpler wording | Unsupported claims and meaning changes | Consider only as an internal, human-reviewed experiment |
-| Direct child-facing generative chat | Flexible questions | Unbounded responses on sensitive topics and personal disclosures | Outside the proposed initial scope |
-| Personalized recommendations | Potentially relevant sequence | Need, data requirements, and benefit are unproven | Validate simpler topic/age navigation first |
+| Manual templates and approved content | Predictable structure and review | Editing effort | Establish the baseline |
+| AI draft assistance for adult editors | Faster first drafts and simpler wording | Source fidelity and meaning preservation | Evaluate in a human-reviewed editorial workflow |
+| Child-facing generative chat | Flexible questions | Sensitive responses and personal disclosures | Keep outside the initial scope |
+| Personalized recommendations | Relevant content sequencing | Data needs and incremental benefit | Test simpler topic/age navigation first |
 
-## Evaluation before implementation
+## Evaluation plan
 
-Use a small, expert-reviewed reference set with known topic, intended reading level, and approved source material. Do not use private interviews or children's personal information as prompts.
+I would use an expert-reviewed reference set with defined topics, reading levels, and approved source material. Evaluation inputs would exclude private interviews and children's personal information.
 
 | Dimension | Evaluation approach |
 |---|---|
-| Source fidelity | Check every substantive claim against approved source passages |
-| Meaning preservation | Compare the simplified draft with the source for omissions and distortions |
-| Suitability | Human review for reading level, tone, inclusion, and age relevance |
-| Failure behavior | Test missing, contradictory, or insufficient source material; require an editor-visible limitation |
-| Workflow value | Compare total editing and review time against the manual baseline |
+| Source fidelity | Check substantive claims against approved source passages |
+| Meaning preservation | Compare simplified drafts with the source for omissions and distortions |
+| Suitability | Review reading level, tone, inclusion, and age relevance |
+| Handling uncertainty | Test missing or contradictory source material and surface limitations to the editor |
+| Workflow value | Compare total editing and review time with the manual baseline |
 
-The release gate would require approved content and traceable review before any material reaches a learner. Model choice, system architecture, numerical acceptance thresholds, costs, and achieved improvements are **not specified as facts** because no experiment or implementation exists.
+The proposed workflow would require editorial approval and traceable review before material reaches a learner. I would select a model and define acceptance thresholds based on these quality requirements and the workflow comparison.
 
-The PM lesson is to define a concrete user and workflow, compare AI with a simpler baseline, and make measurable quality requirements part of the product decision.
+This assessment applies the same PM approach as the core project: define the user need, compare alternatives, scope the experience, and identify what to measure.

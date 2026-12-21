@@ -2,45 +2,43 @@
 
 [← Portfolio](../README.md)
 
-## What the archive supports
+## Research objectives
 
-The source set contains a team market-research summary, an illustrated portfolio with discovery material, and Chinese-language research notes on audience age, learning content, gender inclusion, and comparable products. This document is an English synthesis, not a verbatim translation or a new study.
+I investigated how children access sexuality education, what makes sensitive topics difficult to discuss, and how learning formats could support a more coherent experience. The research combined **150+ online survey responses**, stakeholder perspectives, audience research, and competitor analysis.
 
-| Input | What it contributes | What it does not establish |
+| Input | Focus | Product use |
 |---|---|---|
-| Survey research: 150+ online responses | Concerns about access to structured education and family communication | Product usability or educational effectiveness |
-| Discovery material in the original portfolio | Context for the problem framing | Representative findings or consent to publish identifiable interviews |
-| Age and curriculum notes | Questions about age relevance, comprehension, and learning topics | A clinically validated age cutoff or tested curriculum |
-| Domestic and international competitor notes | Alternative delivery formats and positioning hypotheses | Current market share or verified commercial performance |
-| UNESCO and other reference documents | Educational context and a framework considered in planning | Certification, partnership, endorsement, or Point's impact |
+| Online survey | Learning channels, attitudes toward age-appropriate education, and family education needs | Identify recurring needs and shape the problem statement |
+| Qualitative discovery | Perspectives on learning and family communication | Understand the context behind those needs |
+| Age and curriculum research | Comprehension, topic selection, and gender inclusion | Frame the intended audience and learning structure |
+| Competitor analysis | Educational formats and interaction patterns | Compare ways to explain concepts and support practice |
+| UNESCO and other educational references | Topic organization and educational context | Develop the curriculum framework |
 
 ## Research-to-decision map
 
-| Directional insight | Design response evidenced in the archive | Unresolved question |
+| Insight | Design response | Rationale |
 |---|---|---|
-| Children may encounter information without a coherent sequence | Article and chapter branches in the information architecture | Can learners understand the distinction and find a relevant lesson? |
-| Parents may need support discussing sensitive subjects | Parent-support ideas in the early concept; approachable visual presentation in later screens | Which parent support is useful without exposing a child's private activity? |
-| Age and reading ability matter | Age selector in the sketch and home screen; text, video, and scenario formats | Is one interface appropriate across the full intended age range? |
-| Learners need an opportunity to apply concepts | Scenario picker, question screen, and feedback loop | Does practice improve comprehension beyond recall of an answer? |
-| Shared understanding is preferable to unnecessary content separation | Research notes favor shared educational content and exploration of perspectives | How should content and language be reviewed for inclusion and age relevance? |
-
-These are product interpretations of the original materials. They are not causal findings.
+| Children encounter information through fragmented channels | Separate article browsing from chapter-based learning | Provide both an entry point for curiosity and a structured sequence |
+| Sensitive subjects can be difficult to discuss at home | Use approachable presentation and consider parent support | Make the material easier to introduce into a conversation |
+| Age and reading ability shape how children engage | Explore age selection and text, video, and scenario formats | Give the experience flexibility across learning needs |
+| Applying a concept requires more than encountering it | Connect scenario choices to explanations and retry paths | Make reflection part of the interaction |
+| Shared understanding supports inclusive learning | Favor shared educational content and exploration of perspectives | Avoid unnecessarily separating access to knowledge |
 
 ## Research approach
 
-The team collected **150+ online survey responses** and complemented the survey with qualitative discovery and secondary research. The survey explored access to sexuality education, learning channels, attitudes toward age-appropriate education, and family education needs.
+The team collected **150+ online survey responses** and complemented the survey with qualitative discovery and secondary research. I synthesized the findings into three priorities: organize information into chapters, make sensitive topics approachable, and connect explanations with scenario-based practice.
 
-I synthesized the research into three product priorities: organize fragmented information into chapters, make sensitive topics approachable, and connect explanations with scenario-based practice. The public portfolio presents aggregate themes without publishing individual responses or private interview records.
+This synthesis connected the problem definition to the product architecture. The chapter structure addresses fragmented learning; the visual treatment addresses approachability; the practice loop expresses a hypothesis about applying knowledge in context.
 
-## What should be validated next
+## Next research priorities
 
-The following is a **new retrospective proposal**, not completed research:
+My proposed next step is to test a focused topic journey with suitable content and research review:
 
-1. Test whether an intended learner can find a relevant chapter and understand a scenario prompt.
-2. Compare a concept explanation alone with explanation plus scenario practice, using a transfer question rather than repeating the same quiz.
-3. Explore parent support with adults before deciding what child activity, if any, should be shared.
-4. Review content and research procedures with appropriate education and safeguarding expertise before involving children.
+1. Observe whether a learner can find a relevant chapter and understand the scenario prompt.
+2. Compare explanation alone with explanation plus practice, using a new scenario to assess transfer.
+3. Explore with parents what support is useful and what privacy expectations should guide the design.
+4. Review language, reading complexity, and research procedures with education and safeguarding specialists.
 
-Track task completion and comprehension with explicit denominators. Report what participants actually did, including errors and uncertainty; do not substitute engagement for learning.
+I would track task completion, misunderstandings, and the learner's reasoning to assess navigation and comprehension together.
 
-**Source basis:** original portfolio pp. 2–3; team user-group research summary; audience-age, gender, and research-planning notes. See [source notes](source-notes.md).
+**References:** original portfolio pp. 2–3; team user-group research summary; audience-age, gender, and research-planning notes. [Full source notes →](source-notes.md)

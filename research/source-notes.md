@@ -1,31 +1,31 @@
-# Source notes and editorial method
+# Source notes and references
 
 [← Portfolio](../README.md)
 
-This repository contains a selective English case study, not the original private archive. Source locators below allow the author to trace claims without redistributing private records or third-party files.
+This English case study draws on Point's original research, planning, and design materials. The references below connect the narrative to the work behind it.
 
-| Source family | Original source / locator | Use in this case study |
+| Source family | Original source / locator | Contribution to the case study |
 |---|---|---|
-| Main visual portfolio | `Point Porfolio.pdf`, 7 pages | Origin, target audience, research caveats, design process, and screen evidence |
-| Presentation draft | `交互产品.pptx`, 7 slides | English project framing and audience definition |
-| Early venture work | Venture-plan, cost, user-research, and competitor notes under `Point/创业营/` | Early audience and team context; budgets and personal details excluded |
-| Product planning | `产品设计/产品.docx`, framework notes, and product-question notes | Learning structure, proposed functions, and implementation boundary |
-| Audience research | Age-range and gender-separation notes under `调研/` | Audience questions and design hypotheses |
-| Competitive research | `国内竞品分析.docx` and `国外竞品分析.docx` | Historical format comparison; unverified figures and copied prose excluded |
-| Visual design | Selected files from `UI design/`, `交互图/`, and `Logo Design/` | Original visual prototypes and process artifacts |
-| Educational reference | UNESCO et al., *International technical guidance on sexuality education: an evidence-informed approach*, revised edition, 2018 | Framework referenced by the planning documents; PDF not redistributed |
-| Additional background reading | UNFPA policy/technical materials, school-implementation research, and other academic references | Context only; no independent health-effect claim derived for Point |
+| Main visual portfolio | `Point Porfolio.pdf`, 7 pages | Project origin, audience, research, design process, and screen designs |
+| Presentation draft | `交互产品.pptx`, 7 slides | Project framing and audience definition |
+| Venture planning | Venture-plan, cost, user-research, and competitor notes under `Point/创业营/` | Team context and initial proposition |
+| Product planning | `产品设计/产品.docx`, framework notes, and product-question notes | Learning structure and feature exploration |
+| Audience research | Age-range and gender-separation notes under `调研/` | Audience needs and inclusive learning considerations |
+| Competitive research | `国内竞品分析.docx` and `国外竞品分析.docx` | Educational formats and positioning research |
+| Visual design | Selected files from `UI design/`, `交互图/`, and `Logo Design/` | Original screen designs, interaction flows, and visual identity |
+| Educational reference | UNESCO et al., *International technical guidance on sexuality education: an evidence-informed approach*, revised edition, 2018 | Curriculum topic framework |
+| Additional background reading | UNFPA policy/technical materials, school-implementation research, and academic references | Educational and social context |
 
-## Translation and interpretation
+## Editorial approach
 
-Chinese source content has been summarized in English. The public narrative preserves the difference between an observation, a hypothesis, an artifact, and a result. It does not carry forward unsupported medical causality, culturally generalized claims, or source language that overstates effectiveness.
+Chinese materials have been summarized in English, with the focus on research insights, product decisions, and design rationale. The survey scope is **150+ online responses**, confirmed by the author. Competitor observations reflect the research conducted during the project.
 
-The source portfolio uses an imprecise English title for its curriculum reference. This case study uses the title of the actual UNESCO guidance supplied in the folder. It does not imply that an international organization reviewed Point.
+The validation plans, design reflections, and AI opportunity assessment are retrospective proposals added for this case study. Their future-facing framing distinguishes them from the original project deliverables.
 
-## Omitted material
+Part of the original domestic SWOT was labeled AI-assisted; the comparison here focuses on the reviewed educational formats and their implications for Point.
 
-The repository does not include raw questionnaires, individual interviews, participant portraits, team contact information, the internal fund-use plan, entrepreneurship course decks, another creator's portfolio, third-party research PDFs, or downloaded reference graphics.
+## Attribution and privacy
 
-The survey scope is **150+ online responses**, as confirmed by the author. See the [research synthesis](research-synthesis.md) for the approach and product implications, and [timeline and evidence](../product/timeline-and-evidence.md) for contribution and project history.
+The venture began as a team project; the product and design contributions are described in [project development](../product/timeline-and-evidence.md). Educational frameworks and competitor references are credited to their respective sources.
 
-The [AI assessment](../product/ai-opportunity-assessment.md), proposed validation plans, and UX retrospective were newly written for this case study. They must not be described as experiments, features, or iterations completed during the original project.
+[Privacy and rights notice →](../NOTICE.md) · [Visual asset attribution →](../assets/README.md)

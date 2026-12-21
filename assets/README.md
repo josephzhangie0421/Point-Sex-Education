@@ -2,7 +2,7 @@
 
 [← Portfolio](../README.md)
 
-The author confirmed permission to publish the Point UI, logo, and interaction-design work during preparation of this case study. Files below are selected copies of supplied artifacts; no generated image is presented as historical evidence. The screenshots retain their original design content. Descriptive metadata was removed from the logo and architecture PNGs without changing their pixels.
+These original Point UI, logo, and interaction-design assets are included with the author's permission. Their visual content is preserved; descriptive metadata was removed from the logo and architecture PNGs.
 
 | Public asset | Source locator | What it demonstrates |
 |---|---|---|
@@ -14,4 +14,5 @@ The author confirmed permission to publish the Point UI, logo, and interaction-d
 | `process/information-architecture.png` | Architecture screenshot dated 2024-11-05 | Product information structure |
 | `brand/point-logo.png` | Logo screenshot dated 2024-10-27, 20:05:34 | Point visual identity |
 
-No identifiable participant or team photograph is included. Third-party reference documents and competitor screenshots are not bundled. Permission to display the selected project artifacts is not a blanket license for downstream reuse of embedded media. The author should retain the underlying asset permissions; this repository grants no additional reuse license.
+
+[Privacy and rights notice →](../NOTICE.md)

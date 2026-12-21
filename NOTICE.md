@@ -1,7 +1,5 @@
-# Notice
+# Privacy and rights
 
-This repository presents the author's Point product-management case study and selected design artifacts. It is a portfolio, not a production application or a validated educational resource.
+Point's project designs are displayed with the author's permission. Rights in the project assets and embedded third-party material remain with their respective owners; this repository grants no additional reuse license. Educational organizations and products are cited as references, without implying partnership or endorsement.
 
-No open-source or Creative Commons license is granted by this repository. Rights in project assets and any embedded third-party material remain with their respective owners. References to educational organizations or other products do not imply partnership or endorsement.
-
-Private research records and third-party reference files are not distributed. The presence of a visual prototype does not establish a working, launched, or validated feature.
+Research is presented through aggregate themes. Raw questionnaires, private interviews, identifiable participant or team photographs, and contact information are excluded. Third-party reports, course materials, and reference portfolios are not redistributed.
